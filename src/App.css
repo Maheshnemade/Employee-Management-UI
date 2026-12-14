@@ -1,0 +1,103 @@
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+.main-content {
+  padding-bottom: 70px;
+}
+
+/* Footer */
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  min-height: 50px;
+  background-color: black;
+  text-align: center;
+  color: white;
+  padding: 15px 10px;
+  z-index: 1000;
+  font-size: 14px;
+}
+
+/* Employee list */
+.employee-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.employee-table-wrapper table {
+  min-width: 650px;
+  margin-bottom: 0;
+}
+
+.employee-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.employee-actions .btn {
+  margin: 0 !important;
+}
+
+/* Employee form */
+.employee-form-card {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .page-title {
+    font-size: 24px;
+    margin: 16px 0;
+  }
+
+  .employee-form-card {
+    max-width: 100%;
+  }
+
+  .employee-actions .btn {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 21px;
+  }
+
+  .footer {
+    font-size: 12px;
+    padding: 16px 8px;
+  }
+
+  .main-content {
+    padding-bottom: 75px;
+  }
+}
